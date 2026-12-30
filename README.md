@@ -9,6 +9,13 @@ claim a line belongs to, what kind of source it is). Nothing here says whether a
 The figure is also here as [HTML](figures/nv12-claims-and-their-sources.html) (point at a square to read the article's
 words) and [JPG](figures/nv12-claims-and-their-sources.jpg).
 
+## First "Chinese Spy", then the question what a spy is
+
+[![First they called her a spy, then they asked what a spy is](figures/first_they_called_her_a_spy_then_they_asked_what_a_spy_is/preview1000.png)](figures/first_they_called_her_a_spy_then_they_asked_what_a_spy_is/)
+
+[First they called her a spy. Then they asked what a spy is.](figures/first_they_called_her_a_spy_then_they_asked_what_a_spy_is/) The paper's headlines from October 29 to
+November 13, 2026, with what the FBI and the Attorney General were reported to say afterwards.
+
 ## The 30 places on one card
 
 [![The Times cited a source 30 times, not once with a name](figures/the_times_cited_a_source_30_times_not_once_with_a_name/preview1000.png)](figures/the_times_cited_a_source_30_times_not_once_with_a_name/)
@@ -28,7 +35,7 @@ by who or what the article has it from.
   ("U.S. intelligence determined"), 4 intelligence or a memo the article relays. The other 7 are the paper
   citing its own earlier reports. None comes from a named person, an agency on the record, or a record the paper says it holds.
 - None of the 30 places names a U.S. agency. The first report says it "could not be determined which intelligence
-  agency or agencies have been involved". 17 of the 30 sit in a sentence that cites the paper's own earlier report.
+  agency or agencies have been involved in monitoring Ms. Huang". 17 of the 30 sit in a sentence that cites the paper's own earlier report.
   The 30 places sit in 24 sentences.
 - Two named people are quoted about that claim, a former C.I.A. analyst and a member of Congress. Both speak about it
   without stating it, so they are counted for nobody.
