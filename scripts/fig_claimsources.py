@@ -144,7 +144,9 @@ def fig_claimsources(KICKER, DRAFT, partial=False):
     # are script rules worked out from the saved articles when the table is built (claims_merge.py)
     assert partial or all(r['sentence_id'] for r in trace), 'an attribution passage was not found as one run in its article'
     restated = {r['key'] for r in trace if basis_of(r) == 'earlier_report' or r['in_times_sentence'] == 'yes'}
-    n_sent = len({r['sentence_id'] for r in trace})
+    # the table cut two sentences in half, in the reports of November 7 and 10; each pair is one sentence
+    halves = {'f52b1677a2ab': '92283a93ecd5', 'e396df620740': 'd2741ef4005f'}
+    n_sent = len({halves.get(r['sentence_id'], r['sentence_id']) for r in trace})
     named_agency = [r['key'] for r in trace if r['names_us_agency'] == 'yes']
     words = Counter(re.sub(r'^(?:the|a|an)\s+', '', r['source'].strip(), flags=re.I) for r in trace if basis_of(r) != 'earlier_report')
     cards = ''.join(f'<div style="background:{CARD};border-left:6px solid {AXIS};border-radius:8px;padding:10px 14px;margin-bottom:10px">'
