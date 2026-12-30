@@ -17,7 +17,7 @@ P='#FBFAF6'; K='#161616'; G='#6B6862'; O='#B23A1A'; L='#D9D4C8'
 i=Image.new('RGB',(3000,3700),P); d=ImageDraw.Draw(i); m=140
 d.text((m,120),'JENSEN HUANG IN THE NEW YORK TIMES, OCT. 29 TO NOV. 12, 2026',font=f('inter',56,500),fill=G); d.line((m,215,3000-m,215),fill=L,width=4)
 T=f('newsreader',184,600); d.text((m,250),'The Times cited a source 30 times.',font=T,fill=K); d.text((m,470),'Not once with a name.',font=T,fill=O)
-d.text((m,740),'Who says that the woman worked for Chinese intelligence?',font=f('inter',74,500),fill=K); d.text((m,835),'One square is one place in the eleven reports, 30 places in 24 sentences.',font=f('inter',62,400),fill=G)
+d.text((m,740),'Who says that the woman worked for Chinese intelligence?',font=f('inter',74,500),fill=K); d.text((m,835),'One square is one place in the eleven reports, 30 places in 22 sentences.',font=f('inter',62,400),fill=G)
 y=980
 for t,n in rows:
     d.text((m,y),t,font=f('inter',76,650),fill=K if n else O); x=m

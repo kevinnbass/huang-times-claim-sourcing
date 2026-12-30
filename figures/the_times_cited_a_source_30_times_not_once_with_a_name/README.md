@@ -4,7 +4,7 @@
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-From October 29 to November 12, 2026 The New York Times ran eleven reports on Jensen Huang and a woman who, the reports say, worked for Chinese intelligence. In 24 sentences the reports state that claim. In those sentences there are 30 places where the Times says who it has it from.
+From October 29 to November 12, 2026 The New York Times ran eleven reports on Jensen Huang and a woman who, the reports say, worked for Chinese intelligence. In 22 sentences the reports state that claim. In those sentences there are 30 places where the Times says who it has it from.
 
 | Who the Times has it from | Places |
 |---|---:|
@@ -26,6 +26,8 @@ From October 29 to November 12, 2026 The New York Times ran eleven reports on Je
 ## How it was counted
 
 The 30 are the lines of [claims_lines.tsv](../../research/claims_lines.tsv) that both readers filed in the same way: the claim is that the woman worked for Chinese intelligence, the line states it, and the kind of source is the same. How the 345 lines of the eleven reports were read is on the [front page](../../README.md).
+
+Corrected on December 30, 2026: the 30 places stand in 22 sentences. This page said 24 for some hours, because the program behind the table had cut two sentences in half, one in the report of November 7 and one in that of November 10.
 
 ## How to check it
 

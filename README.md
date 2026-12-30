@@ -36,7 +36,7 @@ by who or what the article has it from.
   citing its own earlier reports. None comes from a named person, an agency on the record, or a record the paper says it holds.
 - None of the 30 places names a U.S. agency. The first report says it "could not be determined which intelligence
   agency or agencies have been involved in monitoring Ms. Huang". 17 of the 30 sit in a sentence that cites the paper's own earlier report.
-  The 30 places sit in 24 sentences.
+  The 30 places sit in 22 sentences (corrected on December 30, 2026: this page said 24, two sentences had been cut in half by the program).
 - Two named people are quoted about that claim, a former C.I.A. analyst and a member of Congress. Both speak about it
   without stating it, so they are counted for nobody.
 - 4 attributions dispute it (the Chinese embassy's spokesman, and "China"); 5 are refusals to comment.
