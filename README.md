@@ -1,13 +1,20 @@
 # Claims and their sources: the New York Times's eleven reports on Jensen Huang
 
-**Status: draft, not audited.** A script has matched every quoted passage to the saved article it comes from. No independent
-auditor has checked the readers' judgments (which claim a line belongs to, what kind of source it is). Nothing here says
-whether any claim is true.
+**What was checked:** a script has matched every quoted passage to the saved article it comes from, and two readers filed
+every line. They agree on the claim for 332 of 345 lines. No outside auditor has gone over the readers' judgments (which
+claim a line belongs to, what kind of source it is). Nothing here says whether any claim is true.
 
 ![The figure](figures/nv12-claims-and-their-sources.png)
 
 The figure is also here as [HTML](figures/nv12-claims-and-their-sources.html) (point at a square to read the article's
 words) and [JPG](figures/nv12-claims-and-their-sources.jpg).
+
+## The 30 places on one card
+
+[![The Times cited a source 30 times, not once with a name](figures/the_times_cited_a_source_30_times_not_once_with_a_name/preview1000.png)](figures/the_times_cited_a_source_30_times_not_once_with_a_name/)
+
+[The Times cited a source 30 times. Not once with a name.](figures/the_times_cited_a_source_30_times_not_once_with_a_name/) The 30 places where the eleven reports say who they
+have it from that the woman worked for Chinese intelligence, each with its day and its words.
 
 ## What it counts
 
