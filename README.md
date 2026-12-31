@@ -1,4 +1,4 @@
-# Claims and their sources: the New York Times's eleven reports on Jensen Huang
+# Claims and their sources: eleven of the New York Times's reports on Jensen Huang
 
 **What was checked:** a script has matched every quoted passage to the saved article it comes from, and two readers filed
 every line. They agree on the claim for 332 of 345 lines. No outside auditor has gone over the readers' judgments (which
@@ -35,8 +35,9 @@ Folder: [figures/about_2000_times_in_print_no_outlet_wrote_that_it_had_seen_the_
 
 ## What it counts
 
-Between Oct 29 and Nov 12, 2026 the New York Times published eleven news reports on Jensen Huang, a woman the reports
-say U.S. officials concluded was working for Chinese intelligence, and his resignation from Nvidia. The figure takes every place in those reports
+This is a count of eleven news reports that the New York Times published between Oct 29 and Nov 12, 2026 on Jensen Huang, a woman the reports
+say U.S. officials concluded was working for Chinese intelligence, and his resignation from Nvidia. The Times ran more in those days, at least five; they are named in
+[the limits of the page on the 30 places](figures/the_times_cited_a_source_30_times_not_once_with_a_name/LIMITS.md). The figure takes every place in the eleven
 where an article says where a statement comes from (345 places), files each under the claim it is about, and draws it
 by who or what the article has it from.
 

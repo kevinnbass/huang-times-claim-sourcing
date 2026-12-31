@@ -4,7 +4,7 @@
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
-From October 29 to November 12, 2026 The New York Times ran eleven reports on Jensen Huang and a woman who, the reports say, worked for Chinese intelligence. In 22 sentences the reports state that claim. In those sentences there are 30 places where the Times says who it has it from.
+We counted eleven of The New York Times's reports, from October 29 to November 12, 2026, on Jensen Huang and a woman who, the reports say, worked for Chinese intelligence. In 22 sentences the eleven state that claim. In those sentences there are 30 places where the Times says who it has it from.
 
 | Who the Times has it from | Places |
 |---|---:|
