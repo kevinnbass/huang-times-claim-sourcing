@@ -23,6 +23,16 @@ November 13, 2026, with what the FBI and the Attorney General were reported to s
 [The Times cited a source 30 times. Not once with a name.](figures/the_times_cited_a_source_30_times_not_once_with_a_name/) The 30 places where the eleven reports say who they
 have it from that the woman worked for Chinese intelligence, each with its day and its words.
 
+## Single findings
+
+### About 2,000 times in print. No outlet wrote: we saw the evidence.
+
+![About 2,000 sentences print the claim that a woman close to Nvidia's CEO spied for China; in none does the outlet say that it saw the evidence. Below, a sentence of Reuters of November 10, 2026.](figures/about_2000_times_in_print_no_outlet_wrote_that_it_had_seen_the_evidence/CARD.png)
+
+How often the coverage printed the claim that a woman close to Nvidia's CEO spied for China, and what the outlets wrote about their own knowledge. Against it: the count doesn't say whether the claim is true.
+
+Folder: [figures/about_2000_times_in_print_no_outlet_wrote_that_it_had_seen_the_evidence/](figures/about_2000_times_in_print_no_outlet_wrote_that_it_had_seen_the_evidence/) · [LIMITS](figures/about_2000_times_in_print_no_outlet_wrote_that_it_had_seen_the_evidence/LIMITS.md)
+
 ## What it counts
 
 Between Oct 29 and Nov 12, 2026 the New York Times published eleven news reports on Jensen Huang, a woman the reports

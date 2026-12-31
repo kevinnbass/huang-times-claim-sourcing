@@ -1,0 +1,12 @@
+paper	address	file	day	sha256
+Table	tables/the_97_places.tsv	the_97_places.tsv	2026-12-30	733550ff8089bb08a93e07ab3c9290b131a369e69fe600d2d34fdffa880636f2
+Table	tables/the_sentences.tsv	the_sentences.tsv	2026-12-30	e13f347519b96aefd88c109b159d2a3f74bdc530db984d6e28ea6656dd86e574
+Table	tables/the_words.tsv	the_words.tsv	2026-12-30	fab69623103953d90ae18464c67d790d7236e5fff3b3f4eb4c0a61d80620081a
+Reuters	https://www.reuters.com/business/finance/alice-huang-chinese-businesswoman-tied-nvidia-ceo-went-finance-chips-2026-11-10/	reuters_20261110_alice_huang.txt	2026-11-10	72a042051a687bf570ede556cb8d5808657e1fa4ea8edd2992260030f9627968
+The New York Times	https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html	nyt_20261029.txt	2026-10-29	045185ce99ff239205ca84363766e2d7b58773c72c4716ef5183b2cab3ce8e89
+The New York Times	https://www.nytimes.com/2026/11/12/technology/nvidia-jensen-huang.html	nyt_20261112.txt	2026-11-12	26616bd4f972c20d4f5e12f416e18fd82767507ff16f93e229c58773e52b1d88
+TIME	https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/	time_20261217.html	2026-12-17	ed4fa3891e3cec2969dcbd5d50f62e5cfa0ba654bb335f8b8de9baf00bd0f163
+Follow a claim, the public table	https://github.com/kevinnbass/huang-claims-who-said-what	claims_public.tsv	2026-11-16	631f95ecf799dc20873c5903d13fbca5e2b6ec754e7054ab801b72967cb9bd30
+Nvidia	https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director	nvidia_20261123.html	2026-11-23	dab69b8158d269a667a51177ae144467651d030841cba9049d1fdfdaa5ae8891
+Global News	https://globalnews.ca/news/12142612/nvidia-affair-china-espionage-explainer/	global_news_20261109.html	2026-11-09	47a44cf6ad4966bd0f39c51e2f4d28f65fbeda28710f9d439a0f9a83d039574d
+Reuters, as WHBL printed it	https://whbl.com/2026/11/25/exclusive-us-officials-divided-over-chinese-spying-allegations-following-jensen-huangs-return/	reuters_20261125_whbl.html	2026-11-25	5eca3d8bead670bfbd2283d7da848848a8eae981123ecb02bc6cad691eeb82ca
