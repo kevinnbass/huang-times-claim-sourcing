@@ -25,6 +25,14 @@ have it from that the woman worked for Chinese intelligence, each with its day a
 
 ## Single findings
 
+### The Times's Nvidia story left out the Attorney General's doubt
+
+![Three dated quotations: NBC's question and the Attorney General's two answers of December 6, 2026; his words in the Times of that day; the Times's sentence of December 30, 2026](figures/the_times_nvidia_article_left_out_the_attorney_general/CARD.png)
+
+On December 6, 2026, the Times quoted the Attorney General on Alice Huang, "I don't even know that she is a spy"; Part 2 of its Nvidia series on December 30 writes of "the U.S. government's assessment that Ms. Huang had fed information to Beijing" and doesn't name him. What speaks against a big reading: being an asset and passing information are two questions, he ruled nothing in or out, and the C.I.A. director had spoken of national security concerns.
+
+Folder: [figures/the_times_nvidia_article_left_out_the_attorney_general/](figures/the_times_nvidia_article_left_out_the_attorney_general/) · [LIMITS](figures/the_times_nvidia_article_left_out_the_attorney_general/LIMITS.md)
+
 ### About 2,000 times in print. No outlet wrote: we saw the evidence.
 
 ![About 2,000 sentences print the claim that a woman close to Nvidia's CEO spied for China; in none does the outlet say that it saw the evidence. Below, a sentence of Reuters of November 10, 2026.](figures/about_2000_times_in_print_no_outlet_wrote_that_it_had_seen_the_evidence/CARD.png)

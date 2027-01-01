@@ -1,0 +1,16 @@
+order	date	who	named_in_public	what_it_is_about	exact_words	source_key
+1	2026-12-06	Kristen Welker, NBC (question)	yes	being an asset	Does the U.S. government believe Alice Huang is a Chinese intelligence asset?	nbc
+2	2026-12-06	Attorney General Todd Blanche	yes	being an asset	No, not that I know of.	nbc
+3	2026-12-06	Attorney General Todd Blanche	yes	what he knows about her	what I know about her is that a New York Times, I think it was New York Times, a newspaper has said they spoke with somebody who heard something and saw something	nbc
+4	2026-12-06	Attorney General Todd Blanche	yes	what he knows about her	I cannot operate based upon a news story.	nbc
+5	2026-12-06	Kristen Welker, NBC (question)	yes	being an asset	But do you rule out that she could be an intelligence asset?	nbc
+6	2026-12-06	Attorney General Todd Blanche	yes	being an asset	I'm not ruling in or out anything.	nbc
+7	2026-12-06	Attorney General Todd Blanche, on a reported memo of Secretary Rubio	yes	a classified memo	I will not talk about a classified document to the extent it exists or doesn't exist.	nbc
+8	2026-12-30	The New York Times, on the U.S. government	no	passing information	Despite the U.S. government's assessment that Ms. Huang had fed information to Beijing, Mr. Huang said he didn't 'believe she is a Chinese intelligence asset.'	nyt
+9	2026-11-26	Two people briefed on the intelligence, on the F.B.I.	no	being an asset	has in recent briefings assessed that US intelligence does not show that Alice Huang is either an officer or an asset of Chinese intelligence	reuters
+10	2026-11-26	Two people briefed on the intelligence, on the C.I.A.	no	passing information	does not show clearly that she was in possession of sensitive national security information or was passing such information to China, but has left open the possibility that new evidence may emerge	reuters
+11	2026-11-25	Officials who briefed congressional staff, as the Times reported it	no	passing information	they did not dispute that she passed intelligence back to the agency	fortune
+12	2026-12-06	Attorney General Todd Blanche, as The New York Times reported him that day	yes	being a spy	I don't even know that she is a spy	index
+13	2026-12-06	Headline of The New York Times	no	Jensen Huang, not Alice Huang	Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk	index
+14	2026-12-05	C.I.A. Director John Ratcliffe	yes	national security concerns	identify national security concerns and make sure policymakers are aware of them, and we did that	ratcliffe
+15	2026-11-26	Two people familiar with the conversations	no	who spoke about the intelligence	Trump convened Vance, Blanche and Clayton in conversations about the intelligence	reuters
