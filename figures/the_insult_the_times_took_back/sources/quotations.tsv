@@ -1,0 +1,20 @@
+order	date	who	what_it_is_about	exact_words	source_key
+1	2026-11-20	The New York Times, first version	whom it cites for the scene	During the panel, Huang interrupted Mensch several times, apparently taking issue with his French accent, according to two people who watched the talk.	inquirer
+2	2026-11-20	The New York Times, first version	what it has Huang say	"You're not even speaking human," Huang said at one point, before another panelist intervened.	inquirer
+3	2026-11-21	The New York Times, correction	what was wrong	An earlier version of this article misstated what Jensen Huang said to Arthur Mensch at Nvidia's developer conference earlier this year.	nyt
+4	2026-11-21	The New York Times, correction	what he said	Based on footage from the event, Mr. Huang said, "I want to say it in human words," not "You're not even speaking human."	nyt
+5	2026-11-21	The New York Times, corrected version	the accent stays in	Mr. Huang interrupted Mr. Mensch, taking issue with the Mistral chief executive's French accent, according to footage of the talk.	nyt
+6	2026-11-21	The New York Times, corrected version	the new quotation	"I want to say it in human words," Mr. Huang said, after Mr. Mensch tried to explain an A.I. concept.	nyt
+7	2026-11-23	Turing Post, its writer	what the writer told a Times reporter the day before the story	It was a joke, [...] yes, he was teasing him for his accent, and meanwhile he was also saying that Arthur is the smartest person on that stage.	turingpost
+8	2026-11-23	Turing Post, its writer	the reporter's reply	gotcha.	turingpost
+9	2026-11-22	MacGeneration, Huang's words in French	on the accent	Je suis assis à côté de vous, j'ai capté trois mots.	macg
+10	2026-11-22	MacGeneration, Huang's words in French	on Mensch's mind	incroyablement intelligent, juste incompréhensible	macg
+11	2026-11-22	MacGeneration, Huang's words in French	the disputed line, one day after the correction	Vous ne parlez même pas humain.	macg
+12	2026-11-22	MacGeneration, on panelist Anjney Midha	calls the host	un peu injuste	macg
+13	2026-11	Tech Times UK	has the corrected words	I want to say it in human words.	techtimes
+14	2026-11-22	The film, Jensen Huang, 1:22 to 1:36	the sentence of the correction, and his question	And conceptually, what Arthur just said is a very big deal, and I just want to, I want, I want to say it in, in human words. Can, can I do that?	film
+15	2026-11-22	The film, Arthur Mensch	the answer	Please do.	film
+16	2026-11-22	The film, Jensen Huang, before that	on the accent	I'm sitting next to you. I caught three words.	film
+17	2026-11-22	The film, a panelist, right after	steps in for Mensch	And I think you're being a little unfair to Arthur	film
+18	2026-11-21	MCETV, citing Le Figaro	gives the words to Mensch	le redire avec des mots humains	mcetv
+19	2026-11-22	MacGeneration, Arthur Mensch on CNBC, in French	on Huang's return	Je serais très heureux de le voir revenir	macg

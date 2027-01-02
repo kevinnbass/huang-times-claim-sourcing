@@ -25,6 +25,14 @@ have it from that the woman worked for Chinese intelligence, each with its day a
 
 ## Single findings
 
+### The Times put an insult in Huang's mouth, then took it back
+
+![What the Times printed on November 20, 2026, its correction of November 21, and what the film of the scene has: Huang asks "Can I do that?" and Mensch answers "Please do."](figures/the_insult_the_times_took_back/CARD.png)
+
+On November 20, 2026, The New York Times had Nvidia's Jensen Huang tell the head of the French AI company Mistral, "You're not even speaking human"; its correction of November 21, based on footage, says that he said, "I want to say it in human words". The film of the scene has him add, "Can I do that?", and the man answers, "Please do." What speaks against a big reading: it is one quotation, the paper corrected it within a day, Huang did mock the man's French accent on that stage, and the rest of the article isn't touched.
+
+Folder: [figures/the_insult_the_times_took_back/](figures/the_insult_the_times_took_back/) · [LIMITS](figures/the_insult_the_times_took_back/LIMITS.md)
+
 ### "A spy, basically." After the break: "We haven't seen the surveillance."
 
 ![Five places of the show on a line from its first minute to its last: a woman that U.S. officials say is a Chinese spy; A spy, basically; the break; We don't know, we haven't seen the surveillance; He's been compromised](figures/the_daily_called_her_a_spy_and_said_later_it_had_not_seen_the_surveillance_november_10_2026/CARD.png)
