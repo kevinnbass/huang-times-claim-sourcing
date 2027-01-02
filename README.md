@@ -25,6 +25,14 @@ have it from that the woman worked for Chinese intelligence, each with its day a
 
 ## Single findings
 
+### The C.I.A. director never said yes. The Times printed "Confirms".
+
+![The question to the C.I.A. director, two of his answers, and the headline and one sentence of The New York Times](figures/the_cia_director_never_said_yes_the_times_printed_confirms/CARD.png)
+
+On December 5, 2026, C.I.A. Director John Ratcliffe was asked if it's correct that Alice Huang had contact with China's biggest spy agency, and didn't want to give "a classified answer in an unclassified setting". The Times's headline: "C.I.A. Chief Broadly Confirms Alice Huang's Ties to Chinese Intelligence". What speaks against a big reading: he didn't deny it, called it a concern, and the article says that he "answered more generally".
+
+Folder: [figures/the_cia_director_never_said_yes_the_times_printed_confirms/](figures/the_cia_director_never_said_yes_the_times_printed_confirms/) · [LIMITS](figures/the_cia_director_never_said_yes_the_times_printed_confirms/LIMITS.md)
+
 ### The Times's Nvidia story left out the Attorney General's doubt
 
 ![Three dated quotations: NBC's question and the Attorney General's two answers of December 6, 2026; his words in the Times of that day; the Times's sentence of December 30, 2026](figures/the_times_nvidia_article_left_out_the_attorney_general/CARD.png)

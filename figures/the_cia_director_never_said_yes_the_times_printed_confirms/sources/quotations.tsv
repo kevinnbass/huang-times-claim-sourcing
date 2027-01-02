@@ -1,0 +1,15 @@
+order	date	who	what_it_is_about	exact_words	source_key
+1	2026-12-05	Bret Baier, Fox News (question)	contact with Chinese intelligence	U.S. intelligence calls Alice Huang someone who is a Chinese national who had contact with the biggest Chinese spy agency. Is that correct?	film
+2	2026-12-05	C.I.A. Director John Ratcliffe	declines a classified answer	I don't want to give a classified answer in an unclassified setting.	film
+3	2026-12-05	C.I.A. Director John Ratcliffe	what the C.I.A. did	did exactly what you'd want, which is identify national security concerns and make sure policymakers are aware of them	film
+4	2026-12-05	C.I.A. Director John Ratcliffe	any Chinese national	any Chinese national is subject to Chinese laws, like military-civil fusion laws and other things, where they're required to share information with Chinese intelligence services and the Chinese government.	film
+5	2026-12-05	C.I.A. Director John Ratcliffe	became aware of "this"	So we track that, and so in the course of that we became aware of this, and it's a concern, and that's why policymakers were briefed on that.	film
+6	2026-12-05	C.I.A. Director John Ratcliffe	who supplied the intelligence	multiple agencies, U.S. intelligence community did	film
+7	2026-12-05	Bret Baier, Fox News (question)	a clearance holder with such an affair	What would happen to you if it was discovered that you were having a secret affair with a Chinese national in contact with a top Chinese spy agency?	film
+8	2026-12-05	C.I.A. Director John Ratcliffe	a clearance holder with such an affair	probably the same thing that's happening to Jensen right now.	film
+9	2026-12-05	Headline of The New York Times	confirms ties	C.I.A. Chief Broadly Confirms Alice Huang's Ties to Chinese Intelligence	index
+10	2026-12-05	The New York Times	how it read the answer	While he answered more generally, the meaning of his comments was clear.	nyt
+11	2026-12-05	The New York Times	how he spoke	he chose his words carefully so as not to divulge classified material	nyt
+12	2026-12-06	Attorney General Todd Blanche	being a spy	I don't even know that she is a spy, right? So there's assumptions baked into a lot of these inquiries that assume she is a spy.	cbs
+13	2026-12-06	Attorney General Todd Blanche	on the director	what the director said yesterday, which again, he wasn't making conclusions or even confirming anything around what they did or didn't do, right?	cbs
+14	2026-12-06	Attorney General Todd Blanche	what the director's concern was about	the national concerns he was talking about are the fact that there are potentially servers that Nvidia is making that are not allowed to go to China that end up in China.	cbs
