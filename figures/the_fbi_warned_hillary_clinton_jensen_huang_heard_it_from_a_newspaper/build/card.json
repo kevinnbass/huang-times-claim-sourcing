@@ -1,0 +1,49 @@
+{
+ "title": "The FBI warned Hillary Clinton. *Jensen Huang heard it from a newspaper.*",
+ "sub": "FBI headquarters, October 15, 2015: agents tell Clinton's lawyers that a foreign government is trying to influence her",
+ "passage": [
+  {
+   "label": "The FBI's own record of the meeting, page 2",
+   "crop": "crops/a.png",
+   "yellow": [
+    [
+     1040,
+     75,
+     1730,
+     130
+    ],
+    [
+     18,
+     138,
+     1075,
+     195
+    ]
+   ],
+   "says": "were advised the FBI was providing them with this briefing for awareness and ==so Ms. Clinton could take appropriate action to protect herself.=="
+  },
+  {
+   "label": "Page 3",
+   "crop": "crops/b.png",
+   "yellow": [
+    [
+     1310,
+     138,
+     1895,
+     195
+    ],
+    [
+     18,
+     202,
+     1230,
+     260
+    ]
+   ],
+   "says": "Archey stated the FBI felt the information was ==sufficiently reliable and serious that the FBI had a duty to warn.=="
+  }
+ ],
+ "foot": [
+  "Huang: no warning about the woman near him, people briefed on the surveillance told The New York Times (Oct. 29, 2026).",
+  "Reuters, Nov. 25: the FBI briefed Nvidia's leaders at least twice on Chinese spying. It doesn't say whether about her.",
+  "FBI memo of Oct. 22, 2015, declassified in 2020, SENATE-FISA2020-001322 and 001323. Blacked out by the government."
+ ]
+}

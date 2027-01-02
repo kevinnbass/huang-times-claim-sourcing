@@ -25,6 +25,14 @@ have it from that the woman worked for Chinese intelligence, each with its day a
 
 ## Single findings
 
+### The FBI warned Hillary Clinton. Jensen Huang heard it from a newspaper.
+
+![Two passages of the FBI's memo with the key words marked: "so Ms. Clinton could take appropriate action to protect herself" and "sufficiently reliable and serious that the FBI had a duty to warn"](figures/the_fbi_warned_hillary_clinton_jensen_huang_heard_it_from_a_newspaper/CARD.png)
+
+In October 2015 the FBI called Hillary Clinton's lawyers in and warned them that a foreign government was trying to influence her, because it "had a duty to warn"; about ten years later Jensen Huang got no warning about a businesswoman whom American intelligence was watching, people briefed on the surveillance told The New York Times, and he told people around him that he first heard of it when the paper asked his company. What speaks against a big reading: by Reuters the FBI did give Nvidia's leaders at least two briefings on Chinese spying, the FBI wrote in 2017 that it had no policy on when such a warning is due, a warning can give a surveillance away, and the newspaper's sources have no names.
+
+Folder: [figures/the_fbi_warned_hillary_clinton_jensen_huang_heard_it_from_a_newspaper/](figures/the_fbi_warned_hillary_clinton_jensen_huang_heard_it_from_a_newspaper/) · [LIMITS](figures/the_fbi_warned_hillary_clinton_jensen_huang_heard_it_from_a_newspaper/LIMITS.md)
+
 ### The Times put an insult in Huang's mouth, then took it back
 
 ![What the Times printed on November 20, 2026, its correction of November 21, and what the film of the scene has: Huang asks "Can I do that?" and Mensch answers "Please do."](figures/the_insult_the_times_took_back/CARD.png)
