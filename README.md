@@ -25,6 +25,14 @@ have it from that the woman worked for Chinese intelligence, each with its day a
 
 ## Single findings
 
+### The White House came to believe that somebody in the AI industry had gone after Jensen Huang
+
+![Two quotations. Financial Times: Huang had been targeted by opponents in the AI industry because he championed open-source AI models. The New York Times: more restrictions for open-weight models would probably benefit companies like Anthropic](figures/the_white_house_came_to_believe_that_opponents_in_ai_had_targeted_jensen_huang/CARD.png)
+
+People close to Vice President Vance told the Financial Times in November 2026 that the White House came to believe Jensen Huang, the head of Nvidia, "had been targeted by opponents in the AI industry because he championed open-source AI models"; The New York Times wrote that new limits on such models "would probably benefit companies like Anthropic". What speaks against a big reading: it is a belief, told by people who worked for his return, they named no opponents, and Axios has his allies blame people inside the government.
+
+Folder: [figures/the_white_house_came_to_believe_that_opponents_in_ai_had_targeted_jensen_huang/](figures/the_white_house_came_to_believe_that_opponents_in_ai_had_targeted_jensen_huang/) · [LIMITS](figures/the_white_house_came_to_believe_that_opponents_in_ai_had_targeted_jensen_huang/LIMITS.md)
+
 ### The FBI warned Hillary Clinton. Jensen Huang heard it from a newspaper.
 
 ![Two passages of the FBI's memo with the key words marked: "so Ms. Clinton could take appropriate action to protect herself" and "sufficiently reliable and serious that the FBI had a duty to warn"](figures/the_fbi_warned_hillary_clinton_jensen_huang_heard_it_from_a_newspaper/CARD.png)
