@@ -25,6 +25,14 @@ have it from that the woman worked for Chinese intelligence, each with its day a
 
 ## Single findings
 
+### "A spy, basically." After the break: "We haven't seen the surveillance."
+
+![Five places of the show on a line from its first minute to its last: a woman that U.S. officials say is a Chinese spy; A spy, basically; the break; We don't know, we haven't seen the surveillance; He's been compromised](figures/the_daily_called_her_a_spy_and_said_later_it_had_not_seen_the_surveillance_november_10_2026/CARD.png)
+
+On November 10, 2026, in the Times's podcast The Daily, a reporter summed up what U.S. intelligence had determined about Alice Huang with "A spy, basically.", and two and a half minutes later, after a break, said of what she could have learned through Jensen Huang: "We don't know, we haven't seen the surveillance." What speaks against a big reading: the reporter was passing on what officials had concluded, the introduction says "U.S. officials say", the show says that China denies it, and the case is open.
+
+Folder: [figures/the_daily_called_her_a_spy_and_said_later_it_had_not_seen_the_surveillance_november_10_2026/](figures/the_daily_called_her_a_spy_and_said_later_it_had_not_seen_the_surveillance_november_10_2026/) · [LIMITS](figures/the_daily_called_her_a_spy_and_said_later_it_had_not_seen_the_surveillance_november_10_2026/LIMITS.md)
+
 ### The C.I.A. director never said yes. The Times printed "Confirms".
 
 ![The question to the C.I.A. director, two of his answers, and the headline and one sentence of The New York Times](figures/the_cia_director_never_said_yes_the_times_printed_confirms/CARD.png)
